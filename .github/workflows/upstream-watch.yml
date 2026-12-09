@@ -22,17 +22,34 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 检出仓库
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+
+      # 脚本放在 tools/ 下或直接放在根目录都能识别，避免因路径不符而空跑
+      - name: 定位检查脚本
+        id: locate
+        run: |
+          if [ -f tools/watch_upstreams.py ]; then
+            echo "script=tools/watch_upstreams.py" >> "$GITHUB_OUTPUT"
+            echo "state=tools/upstream-state.json" >> "$GITHUB_OUTPUT"
+            echo "找到脚本：tools/watch_upstreams.py"
+          elif [ -f watch_upstreams.py ]; then
+            echo "script=watch_upstreams.py" >> "$GITHUB_OUTPUT"
+            echo "state=upstream-state.json" >> "$GITHUB_OUTPUT"
+            echo "找到脚本：watch_upstreams.py（根目录）"
+          else
+            echo "::error::仓库里找不到 watch_upstreams.py，请先上传检查脚本"
+            exit 1
+          fi
 
       - name: 检查上游源
         id: check
-        run: python3 tools/watch_upstreams.py
+        run: python3 "${{ steps.locate.outputs.script }}"
 
       - name: 提交指纹基线
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tools/upstream-state.json
+          git add "${{ steps.locate.outputs.state }}"
           if git diff --staged --quiet; then
             echo "指纹无变化，无需提交"
           else
@@ -45,15 +62,20 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          BODY="${{ steps.check.outputs.report }}"
+          if [ ! -f "$BODY" ]; then
+            echo "::error::报告文件不存在：$BODY"
+            exit 1
+          fi
           NUM=$(gh issue list --state open \
                   --search "上游规则源更新提醒 in:title" \
                   --json number --jq 'if length > 0 then .[0].number else "" end')
           if [ -n "$NUM" ]; then
             echo "已有未关闭的提醒 issue #$NUM，追加评论"
-            gh issue comment "$NUM" --body-file tools/upstream-report.md
+            gh issue comment "$NUM" --body-file "$BODY"
           else
             echo "创建新的提醒 issue"
             gh issue create \
               --title "上游规则源更新提醒（$(date -u '+%Y-%m-%d')）" \
-              --body-file tools/upstream-report.md
+              --body-file "$BODY"
           fi

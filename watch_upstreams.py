@@ -19,10 +19,13 @@ import sys
 import urllib.error
 import urllib.request
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HERE = os.path.dirname(os.path.abspath(__file__))
+# 脚本可能放在 tools/ 下，也可能被直接放在仓库根目录，两种都能定位
+ROOT = HERE if os.path.isdir(os.path.join(HERE, "ruleset")) else os.path.dirname(HERE)
 RULESET = os.path.join(ROOT, "ruleset")
-STATE_PATH = os.path.join(ROOT, "tools", "upstream-state.json")
-REPORT_PATH = os.path.join(ROOT, "tools", "upstream-report.md")
+# 状态与报告跟随脚本所在目录，避免两处分散
+STATE_PATH = os.path.join(HERE, "upstream-state.json")
+REPORT_PATH = os.path.join(HERE, "upstream-report.md")
 
 # 文档页、issue、固定 commit、README 说明页：不是持续维护的规则文件，不监控
 SKIP_PAT = re.compile(
@@ -180,9 +183,12 @@ def main():
 
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
+        # 报告路径相对仓库根，供 workflow 直接传给 gh issue --body-file
+        rel_report = os.path.relpath(REPORT_PATH, ROOT).replace(os.sep, "/") if changed else ""
         with open(out, "a", encoding="utf-8") as f:
             f.write("changed=%s\n" % ("true" if changed else "false"))
             f.write("count=%d\n" % len(changed))
+            f.write("report=%s\n" % rel_report)
 
     # Actions 页面直接可见的运行摘要
     summary = os.environ.get("GITHUB_STEP_SUMMARY")

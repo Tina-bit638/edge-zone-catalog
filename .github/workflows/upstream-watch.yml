@@ -1,0 +1,59 @@
+name: 上游规则源变更检查
+
+# 每两周检查一次。cron 无法直接表达「每 14 天」，用每月 1 日和 15 日近似，
+# 实际间隔 14~17 天。UTC 01:00 = 北京时间 09:00。
+# 只做提醒，绝不修改 ruleset/ 下的任何规则文件。
+
+on:
+  schedule:
+    - cron: "0 1 1,15 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: upstream-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 检查上游源
+        id: check
+        run: python3 tools/watch_upstreams.py
+
+      - name: 提交指纹基线
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/upstream-state.json
+          if git diff --staged --quiet; then
+            echo "指纹无变化，无需提交"
+          else
+            git commit -m "chore(upstream): 更新上游源指纹基线"
+            git push
+          fi
+
+      - name: 有更新则开 issue
+        if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          NUM=$(gh issue list --state open \
+                  --search "上游规则源更新提醒 in:title" \
+                  --json number --jq 'if length > 0 then .[0].number else "" end')
+          if [ -n "$NUM" ]; then
+            echo "已有未关闭的提醒 issue #$NUM，追加评论"
+            gh issue comment "$NUM" --body-file tools/upstream-report.md
+          else
+            echo "创建新的提醒 issue"
+            gh issue create \
+              --title "上游规则源更新提醒（$(date -u '+%Y-%m-%d')）" \
+              --body-file tools/upstream-report.md
+          fi

@@ -4,7 +4,7 @@
 # Purpose: 国际流媒体与影音合集（全部 Media 细分规则去重合并）
 # Behavior: classical (Mihomo / OpenClash compatible)
 # Included (18): applemusic, appletv, crunchyroll, deezer, disneyplus, emby, hbo, hulu, netflix, paramountplus, pornhub, primevideo, soundcloud, spotify, tidal, tiktok, twitch, youtube
-# Total Rules: 1671
+# Total Rules: 1657
 payload:
   - DOMAIN,amp-api.music.apple.com
   - DOMAIN,audio.itunes.apple.com
@@ -88,7 +88,6 @@ payload:
   - DOMAIN-SUFFIX,emby.ok.edu.hk
   - DOMAIN-SUFFIX,emby.paoche.ooo
   - DOMAIN-SUFFIX,emby.prprcloud.com
-  - DOMAIN-SUFFIX,emby.wtf
   - DOMAIN-SUFFIX,emby.xeton.dev
   - DOMAIN-SUFFIX,emby.ytoo.li
   - DOMAIN-SUFFIX,embymv.tk
@@ -146,11 +145,8 @@ payload:
   - DOMAIN-SUFFIX,assetshuluimcom-a.akamaihd.net
   - DOMAIN-SUFFIX,callhulu.com
   - DOMAIN-SUFFIX,cws-hulu.conviva.com
-  - DOMAIN-SUFFIX,happyon.jp
-  - DOMAIN-SUFFIX,hjholdings.jp
   - DOMAIN-SUFFIX,hulu.com
   - DOMAIN-SUFFIX,hulu.hb.omtrdc.net
-  - DOMAIN-SUFFIX,hulu.jp
   - DOMAIN-SUFFIX,hulu.playback.edge.bamgrid.com
   - DOMAIN-SUFFIX,hulu.sc.omtrdc.net
   - DOMAIN-SUFFIX,hulu.tv
@@ -207,18 +203,13 @@ payload:
   - IP-CIDR,45.57.0.0/17,no-resolve
   - IP-CIDR,64.120.128.0/17,no-resolve
   - IP-CIDR,66.197.128.0/17,no-resolve
-  - IP-CIDR,69.53.224.0/20,no-resolve
-  - IP-CIDR,69.53.240.0/21,no-resolve
   - IP-CIDR,108.175.32.0/20,no-resolve
-  - IP-CIDR,185.2.220.0/23,no-resolve
-  - IP-CIDR,185.2.222.0/23,no-resolve
   - IP-CIDR,185.9.188.0/22,no-resolve
   - IP-CIDR,192.173.64.0/18,no-resolve
   - IP-CIDR,198.38.96.0/19,no-resolve
   - IP-CIDR,198.45.48.0/20,no-resolve
   - IP-CIDR,207.45.72.0/22,no-resolve
   - IP-CIDR,208.75.76.0/22,no-resolve
-  - IP-CIDR6,2607:fb10::/35,no-resolve
   - IP-CIDR6,2620:10c:7000::/44,no-resolve
   - IP-CIDR6,2a00:86c0::/32,no-resolve
   - IP-CIDR6,2a03:5640::/32,no-resolve
@@ -1326,6 +1317,7 @@ payload:
   - IP-CIDR,99.80.34.64/26,no-resolve
   - IP-CIDR,99.80.88.0/25,no-resolve
   - IP-CIDR6,2607:fb10::/32,no-resolve
+  - PROCESS-NAME,com.netflix.mediaclient
   - DOMAIN,cbsi.live.ott.irdeto.com
   - DOMAIN,cbsplaylistserver.aws.syncbak.com
   - DOMAIN,cbsservice.aws.syncbak.com
@@ -1385,11 +1377,9 @@ payload:
   - DOMAIN-SUFFIX,p-cdn.us
   - DOMAIN-SUFFIX,sndcdn.com
   - DOMAIN-SUFFIX,soundcloud.com
-  - DOMAIN,audio-ak-spotify-com.akamaized.net
   - DOMAIN,audio4-ak-spotify-com.akamaized.net
   - DOMAIN,cdn-spotify-experiments.conductrics.com
   - DOMAIN,heads-ak-spotify-com.akamaized.net
-  - DOMAIN,heads4-ak-spotify-com.akamaized.net
   - DOMAIN,spotify.com.edgesuite.net
   - DOMAIN,spotify.map.fastly.net
   - DOMAIN,spotify.map.fastlylb.net
@@ -1400,7 +1390,6 @@ payload:
   - DOMAIN-SUFFIX,spoti.fi
   - DOMAIN-SUFFIX,spotify-com.akamaized.net
   - DOMAIN-SUFFIX,spotify-everywhere.com
-  - DOMAIN-SUFFIX,spotify.com
   - DOMAIN-SUFFIX,spotify.design
   - DOMAIN-SUFFIX,spotify.link
   - DOMAIN-SUFFIX,spotifycdn.com
@@ -1441,9 +1430,7 @@ payload:
   - DOMAIN-SUFFIX,ipstatp.com
   - DOMAIN-SUFFIX,isnssdk.com
   - DOMAIN-SUFFIX,muscdn.com
-  - DOMAIN-SUFFIX,musical.ly
   - DOMAIN-SUFFIX,sgpstatp.com
-  - DOMAIN-SUFFIX,snssdk.com
   - DOMAIN-SUFFIX,tik-tokapi.com
   - DOMAIN-SUFFIX,tiktok.com
   - DOMAIN-SUFFIX,tiktokcdn-us.com
@@ -1503,7 +1490,6 @@ payload:
   - DOMAIN-SUFFIX,wide-youtube.l.google.com
   - DOMAIN-SUFFIX,withyoutube.com
   - DOMAIN-SUFFIX,youtu.be
-  - DOMAIN-SUFFIX,youtube
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,youtube-ui.l.google.com
   - DOMAIN-SUFFIX,youtube.com

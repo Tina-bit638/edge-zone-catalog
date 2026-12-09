@@ -8,11 +8,7 @@
 #   - https://discussions.apple.com/thread/256245344
 payload:
   - DOMAIN,courier-push-apple.com.akadns.net
-  - DOMAIN,init.ess.apple.com
   - DOMAIN-SUFFIX,ess.apple.com
-  - DOMAIN-SUFFIX,icloud-content.com
   - DOMAIN-SUFFIX,imessage.apple.com
-  - DOMAIN-SUFFIX,imessage.tv
-  - DOMAIN-SUFFIX,iphoneimessage.com
   - DOMAIN-SUFFIX,push-apple.com.akadns.net
   - DOMAIN-SUFFIX,push.apple.com

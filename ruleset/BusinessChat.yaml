@@ -4,7 +4,7 @@
 # Purpose: 商务办公通讯合集（全部 BusinessChat 细分规则去重合并）
 # Behavior: classical (Mihomo / OpenClash compatible)
 # Included (4): line, linkedin, teams, whatsapp
-# Total Rules: 116
+# Total Rules: 106
 payload:
   - DOMAIN-SUFFIX,line.me
   - DOMAIN-SUFFIX,line-apps.com
@@ -14,7 +14,6 @@ payload:
   - DOMAIN-SUFFIX,line-cdn.net
   - DOMAIN-SUFFIX,line-scdn.net
   - DOMAIN-SUFFIX,line.biz
-  - DOMAIN-SUFFIX,line.naver.jp
   - DOMAIN-SUFFIX,linecorp.com
   - DOMAIN-SUFFIX,lin.ee
   - DOMAIN-SUFFIX,gcld-line.com
@@ -26,20 +25,9 @@ payload:
   - DOMAIN-SUFFIX,lineshoppingseller.com
   - DOMAIN-SUFFIX,linetv.tw
   - DOMAIN-SUFFIX,nhncorp.jp
-  - DOMAIN-SUFFIX,scdn.co
   - IP-CIDR,43.223.0.0/16,no-resolve
-  - IP-CIDR,103.2.28.0/24,no-resolve
-  - IP-CIDR,103.2.30.0/23,no-resolve
-  - IP-CIDR,119.235.224.0/24,no-resolve
-  - IP-CIDR,119.235.232.0/24,no-resolve
   - IP-CIDR,119.235.235.0/24,no-resolve
-  - IP-CIDR,119.235.236.0/23,no-resolve
   - IP-CIDR,147.92.128.0/17,no-resolve
-  - IP-CIDR,147.92.248.0/21,no-resolve
-  - IP-CIDR,203.104.128.0/20,no-resolve
-  - IP-CIDR,203.104.144.0/21,no-resolve
-  - IP-CIDR,203.104.152.0/22,no-resolve
-  - IP-CIDR,203.104.156.0/23,no-resolve
   - IP-CIDR6,2400:dcc0::/32,no-resolve
   - DOMAIN-SUFFIX,naver.jp
   - IP-CIDR,103.2.28.0/22,no-resolve
@@ -76,6 +64,8 @@ payload:
   - DOMAIN-SUFFIX,teams.cdn.office.net
   - DOMAIN-SUFFIX,lync.com
   - DOMAIN-SUFFIX,skype.com
+  - DOMAIN-SUFFIX,skypeassets.com
+  - DOMAIN-SUFFIX,skypeforbusiness.com
   - DOMAIN-SUFFIX,keydelivery.mediaservices.windows.net
   - DOMAIN-SUFFIX,streaming.mediaservices.windows.net
   - DOMAIN,aka.ms

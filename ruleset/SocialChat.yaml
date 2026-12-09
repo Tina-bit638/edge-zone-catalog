@@ -4,7 +4,7 @@
 # Purpose: 社交聊天合集（全部 SocialChat 细分规则去重合并）
 # Behavior: classical (Mihomo / OpenClash compatible)
 # Included (21): discord, element, facebook, googlechat, imessage, imo, instagram, kakaotalk, kik, messenger, reddit, signal, snapchat, telegram, threads, threema, twitter, viber, wire, zalo, zoom
-# Total Rules: 420
+# Total Rules: 374
 payload:
   - DOMAIN-SUFFIX,airhorn.solutions
   - DOMAIN-SUFFIX,airhornbot.com
@@ -150,12 +150,8 @@ payload:
   - DOMAIN,chat.google.com
   - DOMAIN,hangouts.google.com
   - DOMAIN,courier-push-apple.com.akadns.net
-  - DOMAIN,init.ess.apple.com
   - DOMAIN-SUFFIX,ess.apple.com
-  - DOMAIN-SUFFIX,icloud-content.com
   - DOMAIN-SUFFIX,imessage.apple.com
-  - DOMAIN-SUFFIX,imessage.tv
-  - DOMAIN-SUFFIX,iphoneimessage.com
   - DOMAIN-SUFFIX,push-apple.com.akadns.net
   - DOMAIN-SUFFIX,push.apple.com
   - DOMAIN-SUFFIX,imo.im
@@ -172,14 +168,9 @@ payload:
   - DOMAIN-SUFFIX,instagr.am
   - DOMAIN-SUFFIX,instagram.com
   - DOMAIN-KEYWORD,instagram
-  - DOMAIN-SUFFIX,daum.net
-  - DOMAIN-SUFFIX,daumcdn.net
   - DOMAIN-SUFFIX,daumkakao.io
   - DOMAIN-SUFFIX,daumpotplayer.com
   - DOMAIN-SUFFIX,kakao.co.kr
-  - DOMAIN-SUFFIX,kakao.com
-  - DOMAIN-SUFFIX,kakaocdn.net
-  - DOMAIN-SUFFIX,kakaocorp.com
   - DOMAIN-SUFFIX,potplayer.tv
   - IP-CIDR,1.201.0.0/24,no-resolve
   - IP-CIDR,27.0.236.0/22,no-resolve
@@ -245,76 +236,39 @@ payload:
   - DOMAIN-SUFFIX,tx.me
   - DOMAIN-SUFFIX,usercontent.dev
   - DOMAIN-KEYWORD,nicegram
-  - IP-CIDR,91.105.192.0/23,no-resolve
-  - IP-CIDR,91.108.4.0/22,no-resolve
-  - IP-CIDR,91.108.8.0/22,no-resolve
-  - IP-CIDR,91.108.12.0/22,no-resolve
-  - IP-CIDR,91.108.16.0/22,no-resolve
-  - IP-CIDR,91.108.20.0/22,no-resolve
-  - IP-CIDR,91.108.56.0/22,no-resolve
-  - IP-CIDR,149.154.160.0/20,no-resolve
-  - IP-CIDR,185.76.151.0/24,no-resolve
   - IP-CIDR,5.28.192.0/18,no-resolve
+  - IP-CIDR,91.105.192.0/23,no-resolve
+  - IP-CIDR,91.108.0.0/16,no-resolve
   - IP-CIDR,109.239.140.0/24,no-resolve
   - IP-CIDR,139.59.210.98/32,no-resolve
+  - IP-CIDR,149.154.160.0/20,no-resolve
+  - IP-CIDR,185.76.151.0/24,no-resolve
   - IP-CIDR,196.55.216.167/32,no-resolve
   - IP-CIDR6,2001:67c:4e8::/48,no-resolve
-  - IP-CIDR6,2001:b28:f23c::/48,no-resolve
-  - IP-CIDR6,2001:b28:f23d::/48,no-resolve
+  - IP-CIDR6,2001:b28:f23c::/47,no-resolve
   - IP-CIDR6,2001:b28:f23f::/48,no-resolve
-  - IP-CIDR6,2a0a:f280::/32,no-resolve
-  - IP-CIDR,149.154.160.0/20
-  - IP-CIDR,149.154.160.0/22
-  - IP-CIDR,149.154.164.0/22
-  - IP-CIDR,149.154.164.250/32
-  - IP-CIDR,149.154.164.8/29
-  - IP-CIDR,149.154.165.120/32
-  - IP-CIDR,149.154.166.120/32
-  - IP-CIDR,149.154.167.117/32
-  - IP-CIDR,149.154.167.118/32
-  - IP-CIDR,149.154.167.192/27
-  - IP-CIDR,149.154.167.40/32
-  - IP-CIDR,149.154.167.42/32
-  - IP-CIDR,149.154.167.50/32
-  - IP-CIDR,149.154.167.51/32
-  - IP-CIDR,149.154.167.90/32
-  - IP-CIDR,149.154.167.91/32
-  - IP-CIDR,149.154.167.99/32
-  - IP-CIDR,149.154.168.0/22
-  - IP-CIDR,149.154.172.0/22
-  - IP-CIDR,149.154.175.10/32
-  - IP-CIDR,149.154.175.100/32
-  - IP-CIDR,149.154.175.117/32
-  - IP-CIDR,149.154.175.50/32
-  - IP-CIDR,91.108.12.0/22
-  - IP-CIDR,91.108.12.0/27
-  - IP-CIDR,91.108.16.0/22
-  - IP-CIDR,91.108.16.0/27
+  - IP-CIDR6,2a0a:f280::/29,no-resolve
   - IP-CIDR,91.108.4.0/22
-  - IP-CIDR,91.108.4.0/24
-  - IP-CIDR,91.108.56.0/22
-  - IP-CIDR,91.108.56.0/24
   - IP-CIDR,91.108.8.0/22
-  - IP-CIDR,91.108.8.0/27
+  - IP-CIDR,91.108.12.0/22
+  - IP-CIDR,91.108.16.0/22
+  - IP-CIDR,91.108.56.0/22
+  - IP-CIDR,149.154.160.0/20
   - IP-CIDR6,2001:67c:4e8::/48
-  - IP-CIDR6,2001:67c:4e8:f002::a/128
-  - IP-CIDR6,2001:67c:4e8:f002::e/128
-  - IP-CIDR6,2001:67c:4e8:f004::a/128
-  - IP-CIDR6,2001:67c:4e8:fa60::/64
   - IP-CIDR6,2001:b28:f23d::/48
-  - IP-CIDR6,2001:b28:f23d:f001::a/128
-  - IP-CIDR6,2001:b28:f23d:f001::e/128
-  - IP-CIDR6,2001:b28:f23d:f003::a/128
-  - IP-CIDR6,2001:b28:f23d:f003::e/128
   - IP-CIDR6,2001:b28:f23f::/48
-  - IP-CIDR6,2001:b28:f23f:f005::a/128
+  - PROCESS-NAME,nekox.messenger
+  - PROCESS-NAME,org.telegram.messenger
+  - PROCESS-NAME,telegram-desktop
+  - PROCESS-NAME,Telegram.exe
+  - PROCESS-NAME,tw.nekomimi.nekogram
+  - PROCESS-NAME,xyz.nextalone.nagram
   - DOMAIN-SUFFIX,threads.com
   - DOMAIN-SUFFIX,threads.net
   - DOMAIN-SUFFIX,threema.ch
   - DOMAIN-SUFFIX,threema.com
   - DOMAIN-SUFFIX,ads-twitter.com
   - DOMAIN-SUFFIX,cms-twdigitalassets.com
-  - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,periscope.tv
   - DOMAIN-SUFFIX,pscp.tv
   - DOMAIN-SUFFIX,t.co

@@ -9,8 +9,6 @@ payload:
   - DOMAIN,ai-gateway.vercel.sh
   - DOMAIN,api.cloudflare.com
   - DOMAIN,api.ngc.nvidia.com
-  - DOMAIN,api.nvidia.com
-  - DOMAIN,auth.grazie.ai
   - DOMAIN,aws-language-servers.us-east-1.amazonaws.com
   - DOMAIN,aws-toolkit-servers.amazonaws.com
   - DOMAIN,build.nvidia.com
@@ -25,7 +23,6 @@ payload:
   - DOMAIN,identitytoolkit.googleapis.com
   - DOMAIN,idetoolkits-hostedfiles.amazonaws.com
   - DOMAIN,idetoolkits.amazonwebservices.com
-  - DOMAIN,integrate.api.nvidia.com
   - DOMAIN,pay.google.com
   - DOMAIN,q.us-east-1.amazonaws.com
   - DOMAIN,securetoken.googleapis.com
@@ -212,9 +209,6 @@ payload:
   - DOMAIN-SUFFIX,otter.ai
   - DOMAIN-SUFFIX,paddle.com
   - DOMAIN-SUFFIX,payments.google.com
-  - DOMAIN-SUFFIX,paypal.com
-  - DOMAIN-SUFFIX,paypal.me
-  - DOMAIN-SUFFIX,paypalobjects.com
   - DOMAIN-SUFFIX,phind.com
   - DOMAIN-SUFFIX,photoroom.com
   - DOMAIN-SUFFIX,pi.ai
@@ -311,7 +305,12 @@ payload:
   - DOMAIN-SUFFIX,zenrows.com
   - DOMAIN-KEYWORD,bedrock
   - DOMAIN-KEYWORD,bedrock-runtime
-  - DOMAIN-KEYWORD,paypal
   - DOMAIN-KEYWORD,stripe
   - IP-ASN,14061,no-resolve
   - IP-ASN,20473,no-resolve
+  - DOMAIN,api.github.com
+  - DOMAIN-SUFFIX,clipdrop.co
+  - DOMAIN-SUFFIX,dify.ai
+  - DOMAIN-SUFFIX,g.ai
+  - DOMAIN-SUFFIX,jasper.ai
+  - DOMAIN-SUFFIX,openart.ai

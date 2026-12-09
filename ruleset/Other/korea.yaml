@@ -1,0 +1,92 @@
+# Provider: korea
+# Service: Korea Region-Locked Services
+# Group: Other
+# Purpose: 有韩国地区 IP 限制的网站与服务（门户、OTT、音源、电商、游戏、网银）
+# Behavior: classical (Mihomo / OpenClash compatible)
+# Policy: 需指向韩国节点，否则地区校验失败
+# Note: Kakao / Daum 的共享域名（kakao.com、kakaocdn.net、kakaocorp.com、daum.net、
+#       daumcdn.net）统一归本组，SocialChat/kakaotalk.yaml 已同步移出，
+#       仅保留其 IP 段与独家域名，避免同一服务跨组分散
+# Sources:
+#   - 人工整理（无自动上游，按服务官网与地区限制实测补充）
+#   - 2026-12-08 按用户提供的韩国站点清单扩充至 79 条
+payload:
+  - DOMAIN-SUFFIX,11st.co.kr
+  - DOMAIN-SUFFIX,29cm.co.kr
+  - DOMAIN-SUFFIX,afreeca.tv
+  - DOMAIN-SUFFIX,afreecatv.co.kr
+  - DOMAIN-SUFFIX,afreecatv.com
+  - DOMAIN-SUFFIX,auction.co.kr
+  - DOMAIN-SUFFIX,baemin.com
+  - DOMAIN-SUFFIX,baemin.in
+  - DOMAIN-SUFFIX,bmart.co.kr
+  - DOMAIN-SUFFIX,bugs.co.kr
+  - DOMAIN-SUFFIX,cj.net
+  - DOMAIN-SUFFIX,cjenm.com
+  - DOMAIN-SUFFIX,cjhello.com
+  - DOMAIN-SUFFIX,coupang.co.kr
+  - DOMAIN-SUFFIX,coupang.com
+  - DOMAIN-SUFFIX,coupang.net
+  - DOMAIN-SUFFIX,coupangcdn.com
+  - DOMAIN-SUFFIX,coupangplay.com
+  - DOMAIN-SUFFIX,coupangplay.net
+  - DOMAIN-SUFFIX,daangn.com
+  - DOMAIN-SUFFIX,daangn.kr
+  - DOMAIN-SUFFIX,daum.net
+  - DOMAIN-SUFFIX,daumcdn.net
+  - DOMAIN-SUFFIX,esmplus.com
+  - DOMAIN-SUFFIX,frograms.com
+  - DOMAIN-SUFFIX,g9.co.kr
+  - DOMAIN-SUFFIX,genie.co.kr
+  - DOMAIN-SUFFIX,genie.com
+  - DOMAIN-SUFFIX,geniemusic.co.kr
+  - DOMAIN-SUFFIX,gmarket.co.kr
+  - DOMAIN-SUFFIX,gmarket.com
+  - DOMAIN-SUFFIX,ibk.co.kr
+  - DOMAIN-SUFFIX,interpark.com
+  - DOMAIN-SUFFIX,interparkcdn.net
+  - DOMAIN-SUFFIX,interparkglobal.com
+  - DOMAIN-SUFFIX,kakao.com
+  - DOMAIN-SUFFIX,kakaocdn.net
+  - DOMAIN-SUFFIX,kakaocorp.com
+  - DOMAIN-SUFFIX,kakaoenterprise.com
+  - DOMAIN-SUFFIX,kakaopage.com
+  - DOMAIN-SUFFIX,karrot.com
+  - DOMAIN-SUFFIX,karrotmarket.com
+  - DOMAIN-SUFFIX,kbstar.com
+  - DOMAIN-SUFFIX,melon.co.kr
+  - DOMAIN-SUFFIX,melon.com
+  - DOMAIN-SUFFIX,meloncdn.com
+  - DOMAIN-SUFFIX,musinsa.com
+  - DOMAIN-SUFFIX,musinsastudio.com
+  - DOMAIN-SUFFIX,naver.com
+  - DOMAIN-SUFFIX,naver.me
+  - DOMAIN-SUFFIX,naver.net
+  - DOMAIN-SUFFIX,navercorp.com
+  - DOMAIN-SUFFIX,ncsoft.com
+  - DOMAIN-SUFFIX,netmarble.com
+  - DOMAIN-SUFFIX,nexon.com
+  - DOMAIN-SUFFIX,nol.world
+  - DOMAIN-SUFFIX,oliveyoung.co.kr
+  - DOMAIN-SUFFIX,oliveyoung.com
+  - DOMAIN-SUFFIX,plaync.com
+  - DOMAIN-SUFFIX,pooq.co.kr
+  - DOMAIN-SUFFIX,pstatic.net
+  - DOMAIN-SUFFIX,shinhan.com
+  - DOMAIN-SUFFIX,soldout.co.kr
+  - DOMAIN-SUFFIX,sooplive.co.kr
+  - DOMAIN-SUFFIX,sooplive.com
+  - DOMAIN-SUFFIX,toss.im
+  - DOMAIN-SUFFIX,tossbank.com
+  - DOMAIN-SUFFIX,tving.co.kr
+  - DOMAIN-SUFFIX,tving.com
+  - DOMAIN-SUFFIX,watcha.co.kr
+  - DOMAIN-SUFFIX,watcha.com
+  - DOMAIN-SUFFIX,watcha.net
+  - DOMAIN-SUFFIX,wavve.com
+  - DOMAIN-SUFFIX,wavve.io
+  - DOMAIN-SUFFIX,wavve.kr
+  - DOMAIN-SUFFIX,woowahan.com
+  - DOMAIN-SUFFIX,yes24.co.kr
+  - DOMAIN-SUFFIX,yes24.com
+  - DOMAIN-SUFFIX,yesfile.com

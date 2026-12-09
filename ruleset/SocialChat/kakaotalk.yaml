@@ -3,18 +3,15 @@
 # Group: SocialChat
 # Purpose: 韩国主流即时通讯与语音视频通话
 # Behavior: classical (Mihomo / OpenClash compatible)
+# Note: kakao.com / kakaocdn.net / kakaocorp.com / daum.net / daumcdn.net
+#       已归 Other/korea.yaml（韩国地区总集），此处只留 IP 段与独家域名
 # Sources:
 #   - https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/KakaoTalk/README.md
 #   - https://norules.oss-cn-shanghai.aliyuncs.com/data/KakaoTalk.yaml
 payload:
-  - DOMAIN-SUFFIX,daum.net
-  - DOMAIN-SUFFIX,daumcdn.net
   - DOMAIN-SUFFIX,daumkakao.io
   - DOMAIN-SUFFIX,daumpotplayer.com
   - DOMAIN-SUFFIX,kakao.co.kr
-  - DOMAIN-SUFFIX,kakao.com
-  - DOMAIN-SUFFIX,kakaocdn.net
-  - DOMAIN-SUFFIX,kakaocorp.com
   - DOMAIN-SUFFIX,potplayer.tv
   - IP-CIDR,1.201.0.0/24,no-resolve
   - IP-CIDR,27.0.236.0/22,no-resolve

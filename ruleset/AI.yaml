@@ -4,24 +4,16 @@
 # Purpose: 海外 AI 服务合集（全部 AI 细分规则与兜底规则去重合并）
 # Behavior: classical (Mihomo / OpenClash compatible)
 # Included (22): characterai, claude, copilot, cursor, elevenlabs, gemini, google, grok, groq, huggingface, manus, metaai, midjourney, mistral, openai, openrouter, otherai, perplexity, poe, runway, suno, windsurf
-# Total Rules: 1296
+# Total Rules: 1208
 payload:
   - DOMAIN-SUFFIX,character.ai
   - DOMAIN-SUFFIX,characterai.io
-  - DOMAIN,anthropic.com
   - DOMAIN,apple-relay.apple.com
   - DOMAIN,apple-relay.cloudflare.com
   - DOMAIN,apple-relay.fastly-edge.com
   - DOMAIN,apple-relay.mask.apple-dns.net
-  - DOMAIN,augmentcode.com
   - DOMAIN,cdn.usefathom.com
-  - DOMAIN,claude.ai
-  - DOMAIN,claude.com
   - DOMAIN,cp4.cloudflare.com
-  - DOMAIN,cursor-cdn.com
-  - DOMAIN,cursor.com
-  - DOMAIN,cursor.sh
-  - DOMAIN,cursorapi.com
   - DOMAIN,gspe1-ssl.ls.apple.com
   - DOMAIN,guzzoni.apple.com
   - DOMAIN,servd-anthropic-website.b-cdn.net
@@ -37,55 +29,22 @@ payload:
   - DOMAIN-SUFFIX,claudemcpcontent.com
   - DOMAIN-SUFFIX,claudeusercontent.com
   - DOMAIN,api.msn.com
-  - DOMAIN,api.statsig.com
   - DOMAIN,assets.msn.com
-  - DOMAIN,browser-intake-datadoghq.com
-  - DOMAIN,chat.openai.com.cdn.cloudflare.net
   - DOMAIN,copilot.microsoft.com
   - DOMAIN,gateway.bingviz.microsoft.net
   - DOMAIN,gateway.bingviz.microsoftapp.net
   - DOMAIN,in.appcenter.ms
   - DOMAIN,location.microsoft.com
   - DOMAIN,odc.officeapps.live.com
-  - DOMAIN,openai-api.arkoselabs.com
-  - DOMAIN,openaicomproductionae4b.blob.core.windows.net
-  - DOMAIN,production-openaicom-storage.azureedge.net
   - DOMAIN,r.bing.com
   - DOMAIN,self.events.data.microsoft.com
   - DOMAIN,services.bingapis.com
-  - DOMAIN,static.cloudflareinsights.com
   - DOMAIN,studiostaticassetsprod.azureedge.net
   - DOMAIN,sydney.bing.com
-  - DOMAIN-KEYWORD,openaicom-api
-  - DOMAIN-SUFFIX,algolia.net
   - DOMAIN-SUFFIX,api.microsoftapp.net
-  - DOMAIN-SUFFIX,auth0.com
   - DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
   - DOMAIN-SUFFIX,challenges.cloudflare.com
-  - DOMAIN-SUFFIX,chatgpt.com
-  - DOMAIN-SUFFIX,chatgpt.livekit.cloud
-  - DOMAIN-SUFFIX,client-api.arkoselabs.com
   - DOMAIN-SUFFIX,edgeservices.bing.com
-  - DOMAIN-SUFFIX,events.statsigapi.net
-  - DOMAIN-SUFFIX,featuregates.org
-  - DOMAIN-SUFFIX,host.livekit.cloud
-  - DOMAIN-SUFFIX,identrust.com
-  - DOMAIN-SUFFIX,intercom.io
-  - DOMAIN-SUFFIX,intercomcdn.com
-  - DOMAIN-SUFFIX,launchdarkly.com
-  - DOMAIN-SUFFIX,oaistatic.com
-  - DOMAIN-SUFFIX,oaiusercontent.com
-  - DOMAIN-SUFFIX,observeit.net
-  - DOMAIN-SUFFIX,openai.com
-  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
-  - DOMAIN-SUFFIX,openaicom.imgix.net
-  - DOMAIN-SUFFIX,segment.io
-  - DOMAIN-SUFFIX,sentry.io
-  - DOMAIN-SUFFIX,stripe.com
-  - DOMAIN-SUFFIX,turn.livekit.cloud
-  - IP-CIDR,24.199.123.28/32,no-resolve
-  - IP-CIDR,64.23.132.171/32,no-resolve
-  - DOMAIN,api.githubcopilot.com
   - DOMAIN,copilot-proxy.githubusercontent.com
   - DOMAIN,copilot-telemetry-service.githubusercontent.com
   - DOMAIN,copilot-telemetry.githubusercontent.com
@@ -107,63 +66,34 @@ payload:
   - DOMAIN,aida.googleapis.com
   - DOMAIN,aisandbox-pa.googleapis.com
   - DOMAIN,alkalicore-pa.clients6.google.com
-  - DOMAIN,alkalimakersuite-pa.clients6.google.com
-  - DOMAIN,antigravity-unleash.goog
-  - DOMAIN,antigravity.google
-  - DOMAIN,api.github.com
-  - DOMAIN,api.jetbrains.ai
-  - DOMAIN,civitai.com
   - DOMAIN,daily-cloudcode-pa.googleapis.com
   - DOMAIN,gateway.ai.cloudflare.com
-  - DOMAIN,jules.google.com
-  - DOMAIN,makersuite.google.com
-  - DOMAIN,openrouter.ai
-  - DOMAIN,robinfrontend-pa.googleapis.com
   - DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
   - DOMAIN-KEYWORD,colab
   - DOMAIN-KEYWORD,developerprofiles
   - DOMAIN-KEYWORD,generativelanguage
-  - DOMAIN-KEYWORD,openai
-  - DOMAIN-SUFFIX,ai.com
   - DOMAIN-SUFFIX,aistudio.google.com
   - DOMAIN-SUFFIX,apis.google.com
   - DOMAIN-SUFFIX,bard.google.com
-  - DOMAIN-SUFFIX,chat.com
-  - DOMAIN-SUFFIX,clipdrop.co
   - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
-  - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deepmind.google
-  - DOMAIN-SUFFIX,dify.ai
-  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.google
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
-  - DOMAIN-SUFFIX,grok.com
-  - DOMAIN-SUFFIX,groq.com
-  - DOMAIN-SUFFIX,jasper.ai
   - DOMAIN-SUFFIX,makersuite.google.com
-  - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,notebooklm.google
   - DOMAIN-SUFFIX,notebooklm.google.com
-  - DOMAIN-SUFFIX,openart.ai
-  - DOMAIN-SUFFIX,perplexity.ai
-  - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
-  - DOMAIN-SUFFIX,sora.com
-  - DOMAIN-SUFFIX,x.ai
   - DOMAIN,aicode.googleapis.com
   - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity.googleapis.com
   - DOMAIN,cloudaicompanion.googleapis.com
-  - DOMAIN,cloudcode-pa.googleapis.com
-  - DOMAIN,geller-pa.googleapis.com
   - DOMAIN,gemini.gstatic.com
   - DOMAIN,geminiweb-pa.clients.google.com
   - DOMAIN,geminiweb-pa.clients6.google.com
-  - DOMAIN,generativelanguage.googleapis.com
   - DOMAIN,labstailwind.pa.googleapis.com
   - DOMAIN,notebooklm-pa.googleapis.com
   - DOMAIN,notebooklm.googleapis.com
@@ -173,7 +103,6 @@ payload:
   - DOMAIN-SUFFIX,aiplatform.googleapis.com
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,antigravity.google
-  - DOMAIN-SUFFIX,business.gemini.google
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
   - DOMAIN-SUFFIX,jules.google
@@ -186,25 +115,7 @@ payload:
   - DOMAIN-SUFFIX,opal.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-KEYWORD,generativeai
-  - DOMAIN,alt1-mtalk.google.com
-  - DOMAIN,alt2-mtalk.google.com
-  - DOMAIN,alt3-mtalk.google.com
-  - DOMAIN,alt4-mtalk.google.com
-  - DOMAIN,alt5-mtalk.google.com
-  - DOMAIN,alt6-mtalk.google.com
-  - DOMAIN,alt7-mtalk.google.com
-  - DOMAIN,alt8-mtalk.google.com
-  - DOMAIN,android.apis.google.com
-  - DOMAIN,device-provisioning.googleapis.com
-  - DOMAIN,firebaseinstallations.googleapis.com
-  - DOMAIN,lens.l.google.com
-  - DOMAIN,mtalk-dev.google.com
-  - DOMAIN,mtalk-staging.google.com
-  - DOMAIN,mtalk.google.com
-  - DOMAIN,mtalk4.google.com
-  - DOMAIN,play.google.com
   - DOMAIN,voice.telephony.goog
-  - DOMAIN,www.googleapis.com
   - DOMAIN-KEYWORD,aistudio
   - DOMAIN-KEYWORD,appspot
   - DOMAIN-KEYWORD,blogspot
@@ -214,9 +125,7 @@ payload:
   - DOMAIN-SUFFIX,0emm.com
   - DOMAIN-SUFFIX,1e100.net
   - DOMAIN-SUFFIX,1ucrs.com
-  - DOMAIN-SUFFIX,265.com
   - DOMAIN-SUFFIX,2mdn-cn.net
-  - DOMAIN-SUFFIX,2mdn.net
   - DOMAIN-SUFFIX,466453.com
   - DOMAIN-SUFFIX,abc.xyz
   - DOMAIN-SUFFIX,adgoogle.net
@@ -243,7 +152,6 @@ payload:
   - DOMAIN-SUFFIX,apigee.com
   - DOMAIN-SUFFIX,app-analytics-services.com
   - DOMAIN-SUFFIX,app-measurement-cn.com
-  - DOMAIN-SUFFIX,app-measurement.com
   - DOMAIN-SUFFIX,app-measurement.net
   - DOMAIN-SUFFIX,appbridge.ca
   - DOMAIN-SUFFIX,appbridge.io
@@ -380,7 +288,6 @@ payload:
   - DOMAIN-SUFFIX,coova.com
   - DOMAIN-SUFFIX,coova.net
   - DOMAIN-SUFFIX,coova.org
-  - DOMAIN-SUFFIX,crashlytics.com
   - DOMAIN-SUFFIX,crbug.com
   - DOMAIN-SUFFIX,creativelab5.com
   - DOMAIN-SUFFIX,crossmediapanel.com
@@ -396,6 +303,7 @@ payload:
   - DOMAIN-SUFFIX,dataliberation.org
   - DOMAIN-SUFFIX,debug.com
   - DOMAIN-SUFFIX,debugproject.com
+  - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deja.com
   - DOMAIN-SUFFIX,deps.dev
   - DOMAIN-SUFFIX,deps.info
@@ -404,19 +312,13 @@ payload:
   - DOMAIN-SUFFIX,digisfera.com
   - DOMAIN-SUFFIX,digitalassetlinks.org
   - DOMAIN-SUFFIX,digitalattackmap.com
-  - DOMAIN-SUFFIX,docs.google.com
   - DOMAIN-SUFFIX,doubleclick-cn.net
   - DOMAIN-SUFFIX,doubleclick.com
   - DOMAIN-SUFFIX,doubleclick.net
   - DOMAIN-SUFFIX,download.qatp1.net
-  - DOMAIN-SUFFIX,drive.google.com
-  - DOMAIN-SUFFIX,drivefrontend-pa.googleapis.com
-  - DOMAIN-SUFFIX,earth-pa.clients6.google.com
-  - DOMAIN-SUFFIX,earth.google.com
   - DOMAIN-SUFFIX,episodic.com
   - DOMAIN-SUFFIX,fastlane.ci
   - DOMAIN-SUFFIX,fastlane.tools
-  - DOMAIN-SUFFIX,fcmconnection.googleapis.com
   - DOMAIN-SUFFIX,feedburner.com
   - DOMAIN-SUFFIX,fflick.com
   - DOMAIN-SUFFIX,financeleadsonline.com
@@ -707,9 +609,7 @@ payload:
   - DOMAIN-SUFFIX,googlesyndication-cn.com
   - DOMAIN-SUFFIX,googlesyndication.com
   - DOMAIN-SUFFIX,googletagmanager-cn.com
-  - DOMAIN-SUFFIX,googletagmanager.com
   - DOMAIN-SUFFIX,googletagservices-cn.com
-  - DOMAIN-SUFFIX,googletagservices.com
   - DOMAIN-SUFFIX,googletraveladservices-cn.com
   - DOMAIN-SUFFIX,googletraveladservices.com
   - DOMAIN-SUFFIX,googleusercontent.com
@@ -754,19 +654,6 @@ payload:
   - DOMAIN-SUFFIX,keytransparency.com
   - DOMAIN-SUFFIX,keytransparency.foo
   - DOMAIN-SUFFIX,keytransparency.org
-  - DOMAIN-SUFFIX,kh.google.com
-  - DOMAIN-SUFFIX,khm.google.com
-  - DOMAIN-SUFFIX,khm.googleapis.com
-  - DOMAIN-SUFFIX,khm0.google.com
-  - DOMAIN-SUFFIX,khm0.googleapis.com
-  - DOMAIN-SUFFIX,khm1.google.com
-  - DOMAIN-SUFFIX,khm1.googleapis.com
-  - DOMAIN-SUFFIX,khm2.google.com
-  - DOMAIN-SUFFIX,khm2.googleapis.com
-  - DOMAIN-SUFFIX,khm3.google.com
-  - DOMAIN-SUFFIX,khm3.googleapis.com
-  - DOMAIN-SUFFIX,khmdb.google.com
-  - DOMAIN-SUFFIX,khmdb.googleapis.com
   - DOMAIN-SUFFIX,lanternal.com
   - DOMAIN-SUFFIX,like.com
   - DOMAIN-SUFFIX,madewithcode.com
@@ -777,7 +664,6 @@ payload:
   - DOMAIN-SUFFIX,mobileview.page
   - DOMAIN-SUFFIX,monitoring.qpdp1.net
   - DOMAIN-SUFFIX,moodstocks.com
-  - DOMAIN-SUFFIX,mw1.google.com
   - DOMAIN-SUFFIX,near.by
   - DOMAIN-SUFFIX,nest.com
   - DOMAIN-SUFFIX,neverware.com
@@ -830,7 +716,6 @@ payload:
   - DOMAIN-SUFFIX,quickoffice.com
   - DOMAIN-SUFFIX,quiksee.com
   - DOMAIN-SUFFIX,recaptcha-cn.net
-  - DOMAIN-SUFFIX,recaptcha.net
   - DOMAIN-SUFFIX,redhotlabs.com
   - DOMAIN-SUFFIX,redirector.gcpcdn.gvt1.com
   - DOMAIN-SUFFIX,redirector.gvt1.com
@@ -848,7 +733,6 @@ payload:
   - DOMAIN-SUFFIX,screenwisetrends.com
   - DOMAIN-SUFFIX,screenwisetrendspanel.com
   - DOMAIN-SUFFIX,shattered.io
-  - DOMAIN-SUFFIX,signaler-pa.googleapis.com
   - DOMAIN-SUFFIX,snapseed.com
   - DOMAIN-SUFFIX,solveforx.com
   - DOMAIN-SUFFIX,stadia.dev
@@ -934,8 +818,6 @@ payload:
   - IP-CIDR,172.253.122.188/32,no-resolve
   - IP-CIDR,172.253.63.188/32,no-resolve
   - IP-CIDR,173.194.0.0/16,no-resolve
-  - IP-CIDR,173.194.175.188/32,no-resolve
-  - IP-CIDR,173.194.218.188/32,no-resolve
   - IP-CIDR,209.85.233.188/32,no-resolve
   - IP-CIDR,216.73.80.0/20,no-resolve
   - IP-CIDR,64.233.177.188/32,no-resolve
@@ -944,21 +826,16 @@ payload:
   - IP-CIDR,64.233.188.188/32,no-resolve
   - IP-CIDR,64.233.189.188/32,no-resolve
   - IP-CIDR,74.125.0.0/16,no-resolve
-  - IP-CIDR,74.125.127.188/32,no-resolve
-  - IP-CIDR,74.125.137.188/32,no-resolve
-  - IP-CIDR,74.125.203.188/32,no-resolve
-  - IP-CIDR,74.125.204.188/32,no-resolve
-  - IP-CIDR,74.125.206.188/32,no-resolve
-  - IP-CIDR,74.125.23.188/32,no-resolve
-  - IP-CIDR,74.125.24.188/32,no-resolve
-  - IP-CIDR,74.125.28.188/32,no-resolve
   - IP-CIDR6,2620:120:e000::/40,no-resolve
   - DOMAIN,grok.x.com
   - DOMAIN-SUFFIX,grok-sandbox.com
+  - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,grokipedia.com
   - DOMAIN-SUFFIX,groksupport.com
   - DOMAIN-SUFFIX,groktpcontent.com
   - DOMAIN-SUFFIX,grokusercontent.com
+  - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,groq.com
   - DOMAIN-SUFFIX,hf.co
   - DOMAIN-SUFFIX,hf.space
   - DOMAIN-SUFFIX,huggingface.co
@@ -966,22 +843,55 @@ payload:
   - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,manuscdn.com
   - DOMAIN,auth.meta.com
+  - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,metaaivm.com
   - DOMAIN-SUFFIX,midjourney.com
   - DOMAIN-SUFFIX,mistral.ai
+  - DOMAIN,browser-intake-datadoghq.com
+  - DOMAIN,chat.openai.com.cdn.cloudflare.net
+  - DOMAIN,openai-api.arkoselabs.com
   - DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+  - DOMAIN,openaicomproductionae4b.blob.core.windows.net
+  - DOMAIN,production-openaicom-storage.azureedge.net
+  - DOMAIN,static.cloudflareinsights.com
+  - DOMAIN-KEYWORD,openai
+  - DOMAIN-SUFFIX,ai.com
+  - DOMAIN-SUFFIX,algolia.net
   - DOMAIN-SUFFIX,api.statsig.com
+  - DOMAIN-SUFFIX,auth0.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,chatgpt.livekit.cloud
+  - DOMAIN-SUFFIX,client-api.arkoselabs.com
   - DOMAIN-SUFFIX,crixet.com
+  - DOMAIN-SUFFIX,events.statsigapi.net
+  - DOMAIN-SUFFIX,featuregates.org
+  - DOMAIN-SUFFIX,host.livekit.cloud
+  - DOMAIN-SUFFIX,identrust.com
+  - DOMAIN-SUFFIX,intercom.io
+  - DOMAIN-SUFFIX,intercomcdn.com
+  - DOMAIN-SUFFIX,launchdarkly.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaiusercontent.com
+  - DOMAIN-SUFFIX,observeit.net
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+  - DOMAIN-SUFFIX,openaicom.imgix.net
+  - DOMAIN-SUFFIX,segment.io
+  - DOMAIN-SUFFIX,sentry.io
+  - DOMAIN-SUFFIX,turn.livekit.cloud
+  - IP-CIDR,24.199.123.28/32,no-resolve
+  - IP-CIDR,64.23.132.171/32,no-resolve
+  - DOMAIN-SUFFIX,chat.com
   - DOMAIN-SUFFIX,chatgpt.site
   - DOMAIN-SUFFIX,oaistatsig.com
   - DOMAIN-SUFFIX,openai.azure.com
+  - DOMAIN-SUFFIX,sora.com
   - DOMAIN-KEYWORD,chatgpt-async-webps
+  - DOMAIN-KEYWORD,openaicom-api
   - DOMAIN-SUFFIX,openrouter.ai
   - DOMAIN,ai-gateway.vercel.sh
   - DOMAIN,api.cloudflare.com
   - DOMAIN,api.ngc.nvidia.com
-  - DOMAIN,api.nvidia.com
-  - DOMAIN,auth.grazie.ai
   - DOMAIN,aws-language-servers.us-east-1.amazonaws.com
   - DOMAIN,aws-toolkit-servers.amazonaws.com
   - DOMAIN,build.nvidia.com
@@ -996,7 +906,6 @@ payload:
   - DOMAIN,identitytoolkit.googleapis.com
   - DOMAIN,idetoolkits-hostedfiles.amazonaws.com
   - DOMAIN,idetoolkits.amazonwebservices.com
-  - DOMAIN,integrate.api.nvidia.com
   - DOMAIN,pay.google.com
   - DOMAIN,q.us-east-1.amazonaws.com
   - DOMAIN,securetoken.googleapis.com
@@ -1183,9 +1092,6 @@ payload:
   - DOMAIN-SUFFIX,otter.ai
   - DOMAIN-SUFFIX,paddle.com
   - DOMAIN-SUFFIX,payments.google.com
-  - DOMAIN-SUFFIX,paypal.com
-  - DOMAIN-SUFFIX,paypal.me
-  - DOMAIN-SUFFIX,paypalobjects.com
   - DOMAIN-SUFFIX,phind.com
   - DOMAIN-SUFFIX,photoroom.com
   - DOMAIN-SUFFIX,pi.ai
@@ -1282,14 +1188,21 @@ payload:
   - DOMAIN-SUFFIX,zenrows.com
   - DOMAIN-KEYWORD,bedrock
   - DOMAIN-KEYWORD,bedrock-runtime
-  - DOMAIN-KEYWORD,paypal
   - DOMAIN-KEYWORD,stripe
   - IP-ASN,14061,no-resolve
   - IP-ASN,20473,no-resolve
+  - DOMAIN,api.github.com
+  - DOMAIN-SUFFIX,clipdrop.co
+  - DOMAIN-SUFFIX,dify.ai
+  - DOMAIN-SUFFIX,g.ai
+  - DOMAIN-SUFFIX,jasper.ai
+  - DOMAIN-SUFFIX,openart.ai
   - DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
   - DOMAIN,pplx-res.cloudinary.com
+  - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,perplexity.com
   - DOMAIN-SUFFIX,pplx.ai
+  - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,poecdn.net
   - DOMAIN-SUFFIX,qpoe.com
   - DOMAIN-SUFFIX,runway.com
@@ -1298,7 +1211,6 @@ payload:
   - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,codeium.com
   - DOMAIN-SUFFIX,codeiumdata.com
-  - DOMAIN-SUFFIX,windsurf-telemetry.codeium.com
   - DOMAIN-SUFFIX,windsurf.ai
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com

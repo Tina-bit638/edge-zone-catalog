@@ -1,4 +1,4 @@
-# OpenClash 89 条 rule-providers 配置（6 条大组合并 + 83 条细分服务，仓库：Tina-bit638/edge-zone-catalog）
+# OpenClash 93 条 rule-providers 配置（6 条大组合并 + 83 条细分服务 + 4 条 Other 分组，仓库：Tina-bit638/edge-zone-catalog）
 
 rule-providers:
   # ===== 6 大组合并规则集（CN 分组保持独立，不整组合并）（可直接按大组引用，或与下方细分规则自由组合） =====
@@ -93,3 +93,13 @@ rule-providers:
   steamcn: { type: http, behavior: classical, format: yaml, url: 'https://raw.githubusercontent.com/Tina-bit638/edge-zone-catalog/main/ruleset/CN/steamcn.yaml', path: ./rule_provider/CN/steamcn.yaml, interval: 86400 }
   lan: { type: http, behavior: classical, format: yaml, url: 'https://raw.githubusercontent.com/Tina-bit638/edge-zone-catalog/main/ruleset/CN/lan.yaml', path: ./rule_provider/CN/lan.yaml, interval: 86400 }
   chinadirect: { type: http, behavior: classical, format: yaml, url: 'https://raw.githubusercontent.com/Tina-bit638/edge-zone-catalog/main/ruleset/CN/chinadirect.yaml', path: ./rule_provider/CN/chinadirect.yaml, interval: 86400 }
+
+  # ===== Other 分组（地区限制 / 直连策略，不参与大组合并） =====
+  # 日本地区限制站点 -> 日本节点
+  japan: { type: http, behavior: classical, format: yaml, url: 'https://raw.githubusercontent.com/Tina-bit638/edge-zone-catalog/main/ruleset/Other/japan.yaml', path: ./rule_provider/Other/japan.yaml, interval: 86400 }
+  # 韩国地区限制站点 -> 韩国节点
+  korea: { type: http, behavior: classical, format: yaml, url: 'https://raw.githubusercontent.com/Tina-bit638/edge-zone-catalog/main/ruleset/Other/korea.yaml', path: ./rule_provider/Other/korea.yaml, interval: 86400 }
+  # 可直连的境外金融站 -> DIRECT
+  finance: { type: http, behavior: classical, format: yaml, url: 'https://raw.githubusercontent.com/Tina-bit638/edge-zone-catalog/main/ruleset/Other/finance.yaml', path: ./rule_provider/Other/finance.yaml, interval: 86400 }
+  # 地域限制大陆 IP 的境外金融站 -> 代理
+  finance_global: { type: http, behavior: classical, format: yaml, url: 'https://raw.githubusercontent.com/Tina-bit638/edge-zone-catalog/main/ruleset/Other/finance-global.yaml', path: ./rule_provider/Other/finance-global.yaml, interval: 86400 }
